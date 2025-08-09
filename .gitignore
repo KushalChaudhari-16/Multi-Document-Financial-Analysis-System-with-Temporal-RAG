@@ -1,0 +1,181 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+
+Financial-temporal-Rag/src/multi_document_rag_db/
+Financial-temporal-Rag/src/temporal_rag_db/
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Frontend Dependencies (financial-rag-frontend folder)
+financial-rag-frontend/node_modules/
+jspm_packages/
+
+# Backend Dependencies (Financial-temporal-rag folder) 
+Financial-temporal-rag/__pycache__/
+Financial-temporal-rag/**/__pycache__/
+
+# Package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+financial-rag-frontend/package-lock.json
+financial-rag-frontend/yarn.lock
+
+# Frontend Build outputs
+financial-rag-frontend/dist/
+financial-rag-frontend/build/
+financial-rag-frontend/.nuxt/
+financial-rag-frontend/out/
+
+# Frontend Cache directories
+financial-rag-frontend/.cache/
+financial-rag-frontend/.parcel-cache/
+financial-rag-frontend/.next/
+.npm
+.eslintcache
+financial-rag-frontend/.eslintcache
+
+# Frontend Environment files
+financial-rag-frontend/.env
+financial-rag-frontend/.env.local
+financial-rag-frontend/.env.development.local
+financial-rag-frontend/.env.test.local
+financial-rag-frontend/.env.production.local
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Vite specific (frontend build tool)
+vite.config.js.timestamp-*
+financial-rag-frontend/dist-ssr/
+
+# Vue specific
+financial-rag-frontend/.vuepress/dist/
+financial-rag-frontend/*.local
+
+# React specific
+financial-rag-frontend/build/
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+
+chroma_db/
+financial_rag_db/
+financial_rag_db_v2/
+
+
+documents_metadata
+documents_metadata.json
+
+uploads/
+other docs/
+
+
+DEBUG.PY
+
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Git
+.git/
